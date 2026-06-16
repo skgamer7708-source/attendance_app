@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "318318688877",
+    "project_id": "expenceapp-254e2",
+    "storage_bucket": "expenceapp-254e2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:318318688877:android:87717d161c61b75bc71d64",
+        "android_client_info": {
+          "package_name": "com.example.attendance_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAS_3XoXDbjBAlzZinHI_TOSRjlPXZJFGg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
